@@ -4,24 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Noise&amp;Gain</title>
-
-  <!-- Fontes: Inter (texto) e Space Grotesk (títulos) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Analytics (GoatCounter) -->
-  <script data-goatcounter="https://hummmmm7.goatcounter.com/count"
-          async src="//gc.zgo.at/count.js"></script>
-
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ============ CABEÇALHO ============ -->
-  <header class="header container">
-    <a href="#topo" class="logo">Noise<span class="accent">&amp;</span>Gain</a>
+  <!-- ===== Cabeçalho ===== -->
+  <header class="site-header container">
+    <a class="logo" href="#topo">Noise<span>&amp;</span>Gain</a>
     <nav class="nav">
       <a href="#plataforma">Plataforma</a>
       <a href="#pedal">Pedal</a>
@@ -30,174 +19,210 @@
     </nav>
   </header>
 
-  <!-- ============ HERO ============ -->
-  <section id="topo" class="hero container">
-    <div class="hero-text">
-      <p class="eyebrow">Unidade multiefeitos open-source</p>
-      <h1>Um pedal, infinitos efeitos.</h1>
-      <p class="hero-lead">
-        Cria, partilha e compra efeitos na plataforma. Leva-os para o palco
-        num único pedal compacto, sem computador e sem internet.
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section id="topo" class="hero container">
+      <div class="hero__text">
+        <p class="eyebrow">Pedal de efeitos plug and play</p>
+        <h1>Configura uma vez. Liga e toca.</h1>
+        <p class="hero__lead">
+          Escolhe os teus efeitos no computador, envia-os para o pedal e esquece o resto.
+          Só efeitos, sem amplificadores nem menus complicados.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contacto">Quero ser dos primeiros</a>
+          <a class="btn btn--ghost" href="#como">Como funciona</a>
+        </div>
+      </div>
+
+      <div class="hero__art">
+        <!-- Ilustração do pedal -->
+        <svg viewBox="0 0 320 400" role="img" aria-label="Ilustração do pedal Noise&amp;Gain">
+          <!-- corpo -->
+          <rect x="20" y="20" width="280" height="360" rx="22" fill="#1A1C21" stroke="#3A3C42" stroke-width="2"/>
+          <!-- ecrã -->
+          <rect x="48" y="48" width="224" height="64" rx="8" fill="#0E0F12" stroke="#3A3C42"/>
+          <text x="160" y="88" text-anchor="middle" font-family="Space Grotesk, Arial" font-size="22" fill="#FFB547">PRESET 12 / 60</text>
+          <!-- potenciómetros -->
+          <circle cx="90"  cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
+          <line   x1="90"  y1="165" x2="90"  y2="145" stroke="#FFB547" stroke-width="3"/>
+          <circle cx="160" cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
+          <line   x1="160" y1="165" x2="174" y2="150" stroke="#FFB547" stroke-width="3"/>
+          <circle cx="230" cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
+          <line   x1="230" y1="165" x2="218" y2="148" stroke="#FFB547" stroke-width="3"/>
+          <!-- footswitches -->
+          <circle cx="100" cy="300" r="40" fill="#26282E" stroke="#5A5C62" stroke-width="3"/>
+          <circle cx="220" cy="300" r="40" fill="#26282E" stroke="#5A5C62" stroke-width="3"/>
+          <!-- LED -->
+          <circle cx="160" cy="232" r="7" fill="#FFB547"/>
+        </svg>
+      </div>
+    </section>
+
+
+    <!-- ===== Plataforma: três peças ===== -->
+    <section id="plataforma" class="section section--alt platform">
+      <div class="container">
+        <h2>Três peças, um ecossistema</h2>
+        <p class="section__intro">Do computador ao palco, tudo ligado e aberto à comunidade.</p>
+
+        <div class="cards">
+          <article class="card">
+            <p class="card__label">01 · PLATAFORMA</p>
+            <h3>[NOME DA PLATAFORMA]</h3>
+            <p>Cria e experimenta pedais de efeitos diretamente no computador, como plugins. Publica os teus ou usa os de outros músicos.</p>
+          </article>
+
+          <article class="card">
+            <p class="card__label">02 · HARDWARE</p>
+            <h3>[NOME DO PEDAL]</h3>
+            <p>Um pedal compacto que guarda os teus efeitos e os toca sozinho. Liga ao computador só para transferir.</p>
+          </article>
+
+          <article class="card">
+            <p class="card__label">03 · COMUNIDADE</p>
+            <h3>Marketplace aberto</h3>
+            <p>Compra, vende e partilha efeitos. Software e hardware seguem princípios open-source comprovados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== Como funciona ===== -->
+    <section id="como" class="section container">
+      <h2>Como funciona</h2>
+
+      <div class="steps">
+        <div class="step">
+          <p class="step__number">1</p>
+          <h3>Cria ou escolhe</h3>
+          <p>Desenvolve um efeito ou descobre um na biblioteca da comunidade.</p>
+        </div>
+        <div class="step">
+          <p class="step__number">2</p>
+          <h3>Testa no computador</h3>
+          <p>Ouve o resultado em casa antes de o levares para a estrada.</p>
+        </div>
+        <div class="step">
+          <p class="step__number">3</p>
+          <h3>Transfere para o pedal</h3>
+          <p>Liga o pedal, envia os efeitos e organiza-os em presets.</p>
+        </div>
+        <div class="step">
+          <p class="step__number">4</p>
+          <h3>Toca onde quiseres</h3>
+          <p>Liga, pisa e toca. Palco, estúdio ou uma cave sem internet.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== O pedal ===== -->
+    <section id="pedal" class="section section--alt">
+      <div class="container split">
+        <div class="split__text">
+          <h2>Só efeitos. Sem complicações.</h2>
+          <p>
+            Um pedal pensado para quem quer tocar, não configurar. Menos peso no carro,
+            menos pedais para comprar e presets para mudar de som em segundos.
+          </p>
+        </div>
+
+        <ul class="facts">
+          <li>
+            <span class="facts__value">~60</span>
+            <span class="facts__desc">efeitos guardados no próprio dispositivo</span>
+          </li>
+          <li>
+            <span class="facts__value">Presets</span>
+            <span class="facts__desc">para trocar de efeito rapidamente em palco</span>
+          </li>
+          <li>
+            <span class="facts__value">Offline</span>
+            <span class="facts__desc">funciona sem computador e sem ligação à internet</span>
+          </li>
+          <li>
+            <span class="facts__value">Simples</span>
+            <span class="facts__desc">só efeitos, sem amplificadores nem menus complicados</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ===== Preço ===== -->
+    <section id="preco" class="section container price">
+      <p class="eyebrow">Preço previsto</p>
+      <p class="price__value">até 450 €</p>
+      <p class="price__note">
+        Valor previsto para o pedal, ainda sujeito a alterações até ao lançamento.
+        Entra na lista de espera para seres avisado quando houver novidades.
       </p>
-      <div class="button-row">
-        <a class="btn btn-primary" href="#contacto">Quero ser dos primeiros</a>
-        <a class="btn btn-outline-light" href="#como">Como funciona</a>
+      <a class="btn btn--primary" href="#contacto">Quero ser avisado</a>
+    </section>
+
+
+    <!-- ===== Criadores ===== -->
+    <section id="criadores" class="section container">
+      <div class="creators">
+        <div class="creators__text">
+          <h2>Cria. Partilha. Vende.</h2>
+          <p>
+            Programadores, entusiastas de DIY e músicos curiosos podem desenvolver os seus
+            próprios efeitos, publicá-los no marketplace e ganhar com o que criam.
+          </p>
+        </div>
+
+        <div class="creators__card">
+          <p class="eyebrow">Para criadores</p>
+          <p>Ferramentas abertas, documentação e uma comunidade para testar as tuas ideias.</p>
+          <a class="btn btn--outline" href="#contacto">Quero ser criador</a>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Ilustração do pedal (SVG) -->
-    <div class="hero-art">
-      <svg viewBox="0 0 320 400" role="img" aria-label="Ilustração do pedal Noise&amp;Gain">
-        <!-- corpo -->
-        <rect x="20" y="20" width="280" height="360" rx="22" fill="#1A1C21" stroke="#3A3C42" stroke-width="2"/>
-        <!-- ecrã -->
-        <rect x="48" y="48" width="224" height="64" rx="8" fill="#0E0F12" stroke="#3A3C42"/>
-        <text x="160" y="88" text-anchor="middle" font-family="Space Grotesk, Arial" font-size="22" fill="#FFB547">PRESET 12 / 60</text>
-        <!-- 3 potenciómetros -->
-        <circle cx="90"  cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
-        <line x1="90"  y1="165" x2="90"  y2="145" stroke="#FFB547" stroke-width="3"/>
-        <circle cx="160" cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
-        <line x1="160" y1="165" x2="174" y2="150" stroke="#FFB547" stroke-width="3"/>
-        <circle cx="230" cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
-        <line x1="230" y1="165" x2="218" y2="148" stroke="#FFB547" stroke-width="3"/>
-        <!-- 2 botões de pé -->
-        <circle cx="100" cy="300" r="40" fill="#26282E" stroke="#5A5C62" stroke-width="3"/>
-        <circle cx="220" cy="300" r="40" fill="#26282E" stroke="#5A5C62" stroke-width="3"/>
-        <!-- LED -->
-        <circle cx="160" cy="232" r="7" fill="#FFB547"/>
-      </svg>
-    </div>
-  </section>
 
-  <!-- ============ PLATAFORMA (3 cartões) ============ -->
-  <section id="plataforma" class="section section-alt">
-    <div class="container">
-      <h2>Três peças, um ecossistema</h2>
-      <p class="section-lead">Do computador ao palco, tudo ligado e aberto à comunidade.</p>
-
-      <div class="cards">
-        <article class="card">
-          <p class="card-label">01 · PLATAFORMA</p>
-          <h3>[NOME DA PLATAFORMA]</h3>
-          <p>Cria e experimenta pedais de efeitos diretamente no computador, como plugins. Publica os teus ou usa os de outros músicos.</p>
-        </article>
-
-        <article class="card">
-          <p class="card-label">02 · HARDWARE</p>
-          <h3>[NOME DO PEDAL]</h3>
-          <p>Um pedal compacto que guarda os teus efeitos e os toca sozinho. Liga ao computador só para transferir.</p>
-        </article>
-
-        <article class="card">
-          <p class="card-label">03 · COMUNIDADE</p>
-          <h3>Marketplace aberto</h3>
-          <p>Compra, vende e partilha efeitos. Software e hardware seguem princípios open-source comprovados.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ COMO FUNCIONA (4 passos) ============ -->
-  <section id="como" class="section container">
-    <h2>Como funciona</h2>
-
-    <div class="steps">
-      <div class="step">
-        <p class="step-number">1</p>
-        <h3>Cria ou escolhe</h3>
-        <p>Desenvolve um efeito ou descobre um na biblioteca da comunidade.</p>
-      </div>
-      <div class="step">
-        <p class="step-number">2</p>
-        <h3>Testa no computador</h3>
-        <p>Ouve o resultado em casa antes de o levares para a estrada.</p>
-      </div>
-      <div class="step">
-        <p class="step-number">3</p>
-        <h3>Transfere para o pedal</h3>
-        <p>Liga o pedal, envia os efeitos e organiza-os em presets.</p>
-      </div>
-      <div class="step">
-        <p class="step-number">4</p>
-        <h3>Toca onde quiseres</h3>
-        <p>Palco, estúdio ou uma cave sem internet. Sem computador ligado.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ PEDAL (características) ============ -->
-  <section id="pedal" class="section section-alt">
-    <div class="container split">
-      <div class="split-text">
-        <h2>O pedal que substitui a pedaleira inteira</h2>
-        <p class="section-lead">
-          Menos peso no carro, menos dinheiro em pedais individuais e a
-          liberdade de mudar de som em segundos.
+    <!-- ===== Lista de espera ===== -->
+    <section id="contacto" class="section waitlist">
+      <div class="container">
+        <h2>Entra na lista de espera</h2>
+        <p class="waitlist__text">
+          Estamos em fase de validação. Deixa o teu email, diz-nos se és músico, criador de
+          efeitos ou os dois, e avisamos-te quando houver novidades, como a demo no browser
+          ou os primeiros beta testes.
+        </p>
+        <a class="btn btn--dark" href="#">Entrar na lista de espera</a>
+        <p class="waitlist__privacy">
+          Usamos o teu email apenas para te contactar sobre o projeto Noise&amp;Gain.
+          Podes pedir a remoção a qualquer momento: [EMAIL DA EQUIPA]
         </p>
       </div>
+    </section>
 
-      <ul class="features">
-        <li><span class="feature-title">~60</span>     <span>efeitos guardados no próprio dispositivo</span></li>
-        <li><span class="feature-title">Presets</span> <span>para trocar de efeito rapidamente em palco</span></li>
-        <li><span class="feature-title">Offline</span> <span>funciona sem computador e sem ligação à internet</span></li>
-        <li><span class="feature-title">Aberto</span>  <span>inspirado em projetos open-hardware comprovados</span></li>
-      </ul>
-    </div>
-  </section>
 
-  <!-- ============ CRIADORES ============ -->
-  <section id="criadores" class="section container">
-    <div class="split">
-      <div class="split-text">
-        <h2>Cria. Partilha. Vende.</h2>
-        <p class="section-lead">
-          Programadores, entusiastas de DIY e músicos curiosos podem desenvolver
-          os seus próprios efeitos, publicá-los no marketplace e ganhar com o que criam.
-        </p>
+    <!-- ===== Inquérito ===== -->
+    <section id="inquerito" class="survey container">
+      <div class="survey__text">
+        <h2>Ajuda-nos a melhorar</h2>
+        <p>Responde a um inquérito curto sobre como usas pedais de efeitos. As tuas respostas vão moldar o produto.</p>
       </div>
+      <a class="btn btn--outline" href="#">Responder ao inquérito</a>
+    </section>
 
-      <div class="creator-box">
-        <p class="eyebrow">Para criadores</p>
-        <p>Ferramentas abertas, documentação e uma comunidade para testar as tuas ideias.</p>
-        <a class="btn btn-outline-accent" href="#contacto">Quero ser criador</a>
-      </div>
-    </div>
-  </section>
+  </main>
 
-  <!-- ============ LISTA DE ESPERA ============ -->
-  <section id="contacto" class="waitlist">
-    <div class="waitlist-inner">
-      <h2>Entra na lista de espera</h2>
-      <p class="waitlist-lead">
-        Estamos em fase de validação. Deixa o teu email, diz-nos se és músico,
-        criador de efeitos ou os dois, e avisamos-te quando houver novidades,
-        como a demo no browser ou os primeiros beta testes.
-      </p>
-      <a class="btn btn-dark" href="#">Entrar na lista de espera</a>
-      <p class="waitlist-note">
-        Usamos o teu email apenas para te contactar sobre o projeto Noise&amp;Gain.
-        Podes pedir a remoção a qualquer momento: [EMAIL DA EQUIPA]
-      </p>
-    </div>
-  </section>
 
-  <!-- ============ INQUÉRITO ============ -->
-  <section id="inquerito" class="section container split survey">
-    <div class="split-text">
-      <h2 class="h2-small">Ajuda-nos a melhorar</h2>
-      <p class="section-lead">
-        Responde a um inquérito curto sobre como usas pedais de efeitos.
-        As tuas respostas vão moldar o produto.
-      </p>
-    </div>
-    <a class="btn btn-outline-accent" href="#">Responder ao inquérito</a>
-  </section>
-
-  <!-- ============ RODAPÉ ============ -->
-  <footer class="footer container">
+  <!-- ===== Rodapé ===== -->
+  <footer class="site-footer container">
     <span>Noise&amp;Gain · IET 2026 · Universidade de Coimbra</span>
     <span>Diogo Teixeira · Duarte Simões · Rodrigo Conceição · Sofia Relvão · João Cruz</span>
   </footer>
+
+  <!-- Estatísticas de visitas (GoatCounter, sem cookies) -->
+  <script data-goatcounter="https://hummmmm7.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 
 </body>
 </html>
