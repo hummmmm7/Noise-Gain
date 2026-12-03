@@ -111,7 +111,10 @@ h2 {
 
 /* Botões */
 .btn {
+  border: none;
   border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
   transition: opacity .15s;
 }
 .btn:hover { opacity: .85; }
@@ -423,4 +426,103 @@ h2 {
   justify-content: space-between;
   font-size: 14px;
   color: var(--text-faint);
+}
+
+/* ---------- Popup (Lista de espera) ---------- */
+
+.modal {
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  padding: 0;
+  background: var(--bg-alt);
+  color: var(--text);
+  max-width: 440px;
+  width: calc(100% - 2rem);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+}
+
+.modal::backdrop {
+  background: rgba(14, 15, 18, 0.8);
+  backdrop-filter: blur(4px);
+}
+
+.modal__box {
+  position: relative;
+  padding: 36px 32px;
+}
+
+.modal__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: var(--text-faint);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  transition: color .15s;
+}
+.modal__close:hover {
+  color: var(--text);
+}
+
+.modal__box .eyebrow {
+  margin-bottom: 12px;
+}
+
+.modal__box h3 {
+  font-size: 28px;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+
+.modal__desc {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal__form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.modal__form input,
+.modal__form select {
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.modal__form input:focus,
+.modal__form select:focus {
+  outline: 2px solid var(--accent);
+  border-color: transparent;
+}
+
+.modal__form .btn {
+  margin-top: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.modal__feedback {
+  font-size: 14px;
+  text-align: center;
+  color: var(--accent);
+  min-height: 20px;
 }

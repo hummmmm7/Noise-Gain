@@ -193,7 +193,7 @@
           efeitos ou os dois, e avisamos-te quando houver novidades, como a demo no browser
           ou os primeiros beta testes.
         </p>
-        <a class="btn btn--dark" href="#">Entrar na lista de espera</a>
+        <button type="button" class="btn btn--dark" data-abrir-waitlist>Entrar na lista de espera</button>
         <p class="waitlist__privacy">
           Usamos o teu email apenas para te contactar sobre o projeto Noise&amp;Gain.
           Podes pedir a remoção a qualquer momento: [EMAIL DA EQUIPA]
@@ -222,6 +222,90 @@
     <span>Noise&amp;Gain · IET 2026 · Universidade de Coimbra</span>
     <span>Diogo Teixeira · Duarte Simões · Rodrigo Conceição · Sofia Relvão · João Cruz</span>
   </footer>
+
+
+  <!-- ===== Popup Lista de Espera ===== -->
+  <dialog id="modal-waitlist" class="modal">
+    <div class="modal__box">
+      <button type="button" class="modal__close" id="fechar-waitlist" aria-label="Fechar">&times;</button>
+      <p class="eyebrow">Lista de espera</p>
+      <h3>Entra na lista de espera</h3>
+      <p class="modal__desc">Deixa o teu email para receberes novidades e acesso aos primeiros testes.</p>
+
+      <form id="form-waitlist" class="modal__form">
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="tu@exemplo.com" required>
+        </label>
+
+        <label>
+          <span>Qual é o teu perfil?</span>
+          <select name="perfil" required>
+            <option value="Músico">Músico</option>
+            <option value="Criador de efeitos">Criador de efeitos</option>
+            <option value="Músico e Criador">Os dois</option>
+          </select>
+        </label>
+
+        <button type="submit" class="btn btn--primary" id="btn-submit-waitlist">Confirmar inscrição</button>
+        <p id="waitlist-feedback" class="modal__feedback"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <script>
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyR7Hljdw-UKBiIBY6UOhvjwzJhQ6cL7unrVrWH0PJYR77P4MEEpTcDFiZUk_AdUYo/exec";
+    const modal = document.getElementById("modal-waitlist");
+    const form = document.getElementById("form-waitlist");
+    const feedback = document.getElementById("waitlist-feedback");
+    const submitBtn = document.getElementById("btn-submit-waitlist");
+
+    // Abrir popup ao clicar nos botões com data-abrir-waitlist
+    document.querySelectorAll("[data-abrir-waitlist]").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        modal.showModal();
+      });
+    });
+
+    // Fechar popup no X ou ao clicar fora da caixa
+    document.getElementById("fechar-waitlist").addEventListener("click", () => modal.close());
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.close();
+    });
+
+    // Enviar dados para o Google Sheets
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = "A guardar...";
+      feedback.textContent = "";
+
+      const payload = {
+        email: form.email.value.trim(),
+        perfil: form.perfil.value
+      };
+
+      try {
+        await fetch(SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        feedback.textContent = "Inscrição registada! Obrigado pelo interesse.";
+        form.reset();
+        setTimeout(() => modal.close(), 1800);
+      } catch (err) {
+        feedback.textContent = "Erro ao enviar. Tenta novamente.";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Confirmar inscrição";
+      }
+    });
+  </script>
+
+
 
   <!-- Estatísticas de visitas (GoatCounter, sem cookies) -->
   <script data-goatcounter="https://hummmmm7.goatcounter.com/count"
