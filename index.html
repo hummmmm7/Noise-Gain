@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Noise&amp;Gain</title>
+  <title>Noise&amp;Gain · Um pedal, infinitos efeitos</title>
+  <meta name="description" content="Um pedal, infinitos efeitos: cria, partilha e toca offline. Entra na lista de espera do Noise&amp;Gain e garante acesso antecipado.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -27,7 +28,7 @@
         <p class="eyebrow">Pedal de efeitos plug and play</p>
         <h1>Configura uma vez. Liga e toca.</h1>
         <p class="hero__lead">
-          Escolhe os teus efeitos no computador, envia-os para o pedal e esquece o resto.
+          Um pedal, infinitos efeitos: cria, partilha e toca offline. Escolhe os teus efeitos no computador, envia-os para o pedal e esquece o resto.
           Só efeitos, sem amplificadores nem menus complicados.
         </p>
         <div class="hero__actions">
@@ -70,13 +71,13 @@
         <div class="cards">
           <article class="card">
             <p class="card__label">01 · PLATAFORMA</p>
-            <h3>[NOME DA PLATAFORMA]</h3>
+            <h3>Noise&amp;Gain Studio</h3>
             <p>Cria e experimenta pedais de efeitos diretamente no computador, como plugins. Publica os teus ou usa os de outros músicos.</p>
           </article>
 
           <article class="card">
             <p class="card__label">02 · HARDWARE</p>
-            <h3>[NOME DO PEDAL]</h3>
+            <h3>Noise&amp;Gain Core</h3>
             <p>Um pedal compacto que guarda os teus efeitos e os toca sozinho. Liga ao computador só para transferir.</p>
           </article>
 
@@ -89,6 +90,23 @@
       </div>
     </section>
 
+
+
+    <!-- ===== Demo no browser ===== -->
+    <section id="demo" class="section container demo">
+      <div class="demo__text">
+        <p class="eyebrow">Demo no browser</p>
+        <h2>Experimenta o som antes do pedal existir</h2>
+        <p>
+          Estamos a construir uma demonstração interativa em Web Audio, para testares o som
+          do Noise&amp;Gain diretamente no teu navegador antes do lançamento do hardware.
+        </p>
+      </div>
+      <div class="demo__action">
+        <button type="button" class="btn btn--primary" data-abrir-waitlist>Avisem-me quando a demo abrir</button>
+        <p>Os inscritos na lista de espera recebem o acesso primeiro.</p>
+      </div>
+    </section>
 
     <!-- ===== Como funciona ===== -->
     <section id="como" class="section container">
@@ -149,18 +167,26 @@
           </li>
         </ul>
       </div>
+
+      <div class="container proof">
+        <p class="proof__value">80%</p>
+        <p class="proof__text">
+          dos músicos que entrevistámos indicam o peso e o transporte de vários pedais como
+          o maior obstáculo logístico em ensaios e concertos.
+        </p>
+      </div>
     </section>
 
 
-    <!-- ===== Preço ===== -->
-    <section id="preco" class="section container price">
-      <p class="eyebrow">Preço previsto</p>
-      <p class="price__value">até 450 €</p>
-      <p class="price__note">
-        Valor previsto para o pedal, ainda sujeito a alterações até ao lançamento.
-        Entra na lista de espera para seres avisado quando houver novidades.
+    <!-- ===== Acesso antecipado ===== -->
+    <section id="acesso" class="section container early">
+      <p class="eyebrow">Acesso antecipado</p>
+      <p class="early__value">Desconto para os primeiros inscritos</p>
+      <p class="early__note">
+        Quem entrar agora na lista de espera tem desconto de early adopter no lançamento,
+        além de acesso prioritário à demo e aos primeiros testes beta.
       </p>
-      <a class="btn btn--primary" href="#contacto">Quero ser avisado</a>
+      <a class="btn btn--primary" href="#contacto">Garantir acesso antecipado</a>
     </section>
 
 
@@ -191,9 +217,9 @@
         <p class="waitlist__text">
           Estamos em fase de validação. Deixa o teu email, diz-nos se és músico, criador de
           efeitos ou os dois, e avisamos-te quando houver novidades, como a demo no browser
-          ou os primeiros beta testes.
+          ou os primeiros beta testes. Os primeiros inscritos garantem desconto de early adopter.
         </p>
-        <button type="button" class="btn btn--dark" data-abrir-waitlist>Entrar na lista de espera</button>
+        <button type="button" class="btn btn--dark" data-abrir-waitlist>Garantir acesso antecipado</button>
         <p class="waitlist__privacy">
           Usamos o teu email apenas para te contactar sobre o projeto Noise&amp;Gain.
           Podes pedir a remoção a qualquer momento: [EMAIL DA EQUIPA]
@@ -206,7 +232,12 @@
     <section id="inquerito" class="survey container">
       <div class="survey__text">
         <h2>Ajuda-nos a melhorar</h2>
-        <p>Responde a um inquérito curto sobre como usas pedais de efeitos. As tuas respostas vão moldar o produto.</p>
+        <p>Responde a um inquérito curto. As tuas respostas vão moldar o produto e o preço final.</p>
+        <ul class="survey__list">
+          <li>Como usas hoje os pedais em palco e quanto equipamento transportas</li>
+          <li>Que preço te parece razoável para um pedal que substitui dezenas de pedais</li>
+          <li>Se te interessava criar e vender os teus próprios efeitos</li>
+        </ul>
       </div>
       <a class="btn btn--outline"
          href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASNARH1UNUpFOEdQVkRCNDRXS0ZFQkxaUjZHWFBPVy4u"
@@ -230,24 +261,25 @@
       <button type="button" class="modal__close" id="fechar-waitlist" aria-label="Fechar">&times;</button>
       <p class="eyebrow">Lista de espera</p>
       <h3>Entra na lista de espera</h3>
-      <p class="modal__desc">Deixa o teu email para receberes novidades e acesso aos primeiros testes.</p>
+      <p class="modal__desc">Deixa o teu email para receberes novidades, desconto de early adopter e acesso aos primeiros testes.</p>
 
       <form id="form-waitlist" class="modal__form">
         <label>
           <span>Email</span>
-          <input type="email" name="email" placeholder="tu@exemplo.com" required>
+          <input type="email" name="email" placeholder="O teu email principal" required>
         </label>
 
         <label>
           <span>Qual é o teu perfil?</span>
           <select name="perfil" required>
-            <option value="Músico">Músico</option>
-            <option value="Criador de efeitos">Criador de efeitos</option>
-            <option value="Músico e Criador">Os dois</option>
+            <option value="" disabled selected>Escolhe uma opção</option>
+            <option value="Músico">Músico de concerto ou estúdio</option>
+            <option value="Criador de efeitos">Criador de efeitos ou programador</option>
+            <option value="Músico e Criador">Músico e criador (DIY)</option>
           </select>
         </label>
 
-        <button type="submit" class="btn btn--primary" id="btn-submit-waitlist">Confirmar inscrição</button>
+        <button type="submit" class="btn btn--primary" id="btn-submit-waitlist">Garantir acesso antecipado</button>
         <p id="waitlist-feedback" class="modal__feedback"></p>
       </form>
     </div>
@@ -300,7 +332,7 @@
         feedback.textContent = "Erro ao enviar. Tenta novamente.";
       } finally {
         submitBtn.disabled = false;
-        submitBtn.textContent = "Confirmar inscrição";
+        submitBtn.textContent = "Garantir acesso antecipado";
       }
     });
   </script>
