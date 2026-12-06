@@ -554,33 +554,6 @@ h2 {
 }
 
 
-/* ---------- Prova social ---------- */
-
-.proof {
-  margin-top: 64px;
-  padding-top: 40px;
-  border-top: 1px solid var(--border);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 32px;
-  align-items: baseline;
-}
-.proof__value {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: clamp(56px, 8vw, 88px);
-  line-height: 1;
-  letter-spacing: -2px;
-  color: var(--accent);
-}
-.proof__text {
-  flex: 1 1 320px;
-  max-width: 560px;
-  font-size: 19px;
-  line-height: 1.55;
-}
-
-
 /* ---------- Acesso antecipado ---------- */
 
 .early { text-align: center; }
