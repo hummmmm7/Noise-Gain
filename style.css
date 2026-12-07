@@ -587,3 +587,40 @@ h2 {
   line-height: 1.5;
   color: var(--text-muted);
 }
+
+
+/* ---------- Seletor de idioma ---------- */
+
+.lang {
+  display: inline-flex;
+  margin-left: 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  overflow: hidden;
+  align-self: center;
+}
+.lang__btn {
+  padding: 6px 12px;
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.lang__btn:hover { color: var(--accent); }
+.lang__btn[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+
+/* ---------- Link de email na lista de espera ---------- */
+
+.waitlist__privacy a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 500;
+}
