@@ -13,10 +13,14 @@
   <header class="site-header container">
     <a class="logo" href="#topo">Noise<span>&amp;</span>Gain</a>
     <nav class="nav">
-      <a href="#plataforma">Plataforma</a>
-      <a href="#pedal">Pedal</a>
-      <a href="#criadores">Criadores</a>
-      <a href="#contacto">Lista de espera</a>
+      <a href="#plataforma" data-i18n="nav.platform">Plataforma</a>
+      <a href="#pedal" data-i18n="nav.pedal">Pedal</a>
+      <a href="#criadores" data-i18n="nav.creators">Criadores</a>
+      <a href="#contacto" data-i18n="nav.waitlist">Lista de espera</a>
+      <div class="lang" role="group" aria-label="Idioma / Language" data-i18n-attr="aria-label:lang.group">
+        <button type="button" class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
   </header>
 
@@ -25,37 +29,32 @@
     <!-- ===== Hero ===== -->
     <section id="topo" class="hero container">
       <div class="hero__text">
-        <p class="eyebrow">Pedal de efeitos plug and play</p>
-        <h1>Configura uma vez. Liga e toca.</h1>
-        <p class="hero__lead">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Pedal de efeitos plug and play</p>
+        <h1 data-i18n="hero.h1">Configura uma vez. Liga e toca.</h1>
+        <p class="hero__lead" data-i18n="hero.lead">
           Um pedal, infinitos efeitos: cria, partilha e toca offline. Escolhe os teus efeitos no computador, envia-os para o pedal e esquece o resto.
           Só efeitos, sem amplificadores nem menus complicados.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#contacto">Quero ser dos primeiros</a>
-          <a class="btn btn--ghost" href="#como">Como funciona</a>
+          <a class="btn btn--primary" href="#contacto" data-i18n="hero.cta1">Quero ser dos primeiros</a>
+          <a class="btn btn--ghost" href="#como" data-i18n="hero.cta2">Como funciona</a>
         </div>
       </div>
 
       <div class="hero__art">
         <!-- Ilustração do pedal -->
-        <svg viewBox="0 0 320 400" role="img" aria-label="Ilustração do pedal Noise&amp;Gain">
-          <!-- corpo -->
+        <svg viewBox="0 0 320 400" role="img" aria-label="Ilustração do pedal Noise&amp;Gain" data-i18n-attr="aria-label:hero.art">
           <rect x="20" y="20" width="280" height="360" rx="22" fill="#1A1C21" stroke="#3A3C42" stroke-width="2"/>
-          <!-- ecrã -->
           <rect x="48" y="48" width="224" height="64" rx="8" fill="#0E0F12" stroke="#3A3C42"/>
           <text x="160" y="88" text-anchor="middle" font-family="Space Grotesk, Arial" font-size="22" fill="#FFB547">PRESET 12 / 60</text>
-          <!-- potenciómetros -->
           <circle cx="90"  cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
           <line   x1="90"  y1="165" x2="90"  y2="145" stroke="#FFB547" stroke-width="3"/>
           <circle cx="160" cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
           <line   x1="160" y1="165" x2="174" y2="150" stroke="#FFB547" stroke-width="3"/>
           <circle cx="230" cy="165" r="26" fill="#0E0F12" stroke="#FFB547" stroke-width="3"/>
           <line   x1="230" y1="165" x2="218" y2="148" stroke="#FFB547" stroke-width="3"/>
-          <!-- footswitches -->
           <circle cx="100" cy="300" r="40" fill="#26282E" stroke="#5A5C62" stroke-width="3"/>
           <circle cx="220" cy="300" r="40" fill="#26282E" stroke="#5A5C62" stroke-width="3"/>
-          <!-- LED -->
           <circle cx="160" cy="232" r="7" fill="#FFB547"/>
         </svg>
       </div>
@@ -65,73 +64,73 @@
     <!-- ===== Plataforma: três peças ===== -->
     <section id="plataforma" class="section section--alt platform">
       <div class="container">
-        <h2>Três peças, um ecossistema</h2>
-        <p class="section__intro">Do computador ao palco, tudo ligado e aberto à comunidade.</p>
+        <h2 data-i18n="plat.h2">Três peças, um ecossistema</h2>
+        <p class="section__intro" data-i18n="plat.intro">Do computador ao palco, tudo ligado e aberto à comunidade.</p>
 
         <div class="cards">
           <article class="card">
-            <p class="card__label">01 · PLATAFORMA</p>
+            <p class="card__label" data-i18n="plat.c1.label">01 · PLATAFORMA</p>
             <h3>Noise&amp;Gain Studio</h3>
-            <p>Cria e experimenta pedais de efeitos diretamente no computador, como plugins. Publica os teus ou usa os de outros músicos.</p>
+            <p data-i18n="plat.c1.text">Cria e experimenta pedais de efeitos diretamente no computador, como plugins. Publica os teus ou usa os de outros músicos.</p>
           </article>
 
           <article class="card">
-            <p class="card__label">02 · HARDWARE</p>
+            <p class="card__label" data-i18n="plat.c2.label">02 · HARDWARE</p>
             <h3>Noise&amp;Gain Core</h3>
-            <p>Um pedal compacto que guarda os teus efeitos e os toca sozinho. Liga ao computador só para transferir.</p>
+            <p data-i18n="plat.c2.text">Um pedal compacto que guarda os teus efeitos e os toca sozinho. Liga ao computador só para transferir.</p>
           </article>
 
           <article class="card">
-            <p class="card__label">03 · COMUNIDADE</p>
-            <h3>Marketplace aberto</h3>
-            <p>Compra, vende e partilha efeitos. Software e hardware seguem princípios open-source comprovados.</p>
+            <p class="card__label" data-i18n="plat.c3.label">03 · COMUNIDADE</p>
+            <h3 data-i18n="plat.c3.title">Marketplace aberto</h3>
+            <p data-i18n="plat.c3.text">Compra, vende e partilha efeitos. Software e hardware seguem princípios open-source comprovados.</p>
           </article>
         </div>
       </div>
     </section>
-
 
 
     <!-- ===== Demo no browser ===== -->
     <section id="demo" class="section container demo">
       <div class="demo__text">
-        <p class="eyebrow">Demo no browser</p>
-        <h2>Experimenta o som antes do pedal existir</h2>
-        <p>
+        <p class="eyebrow" data-i18n="demo.eyebrow">Demo no browser</p>
+        <h2 data-i18n="demo.h2">Experimenta o som antes do pedal existir</h2>
+        <p data-i18n="demo.text">
           Estamos a construir uma demonstração interativa em Web Audio, para testares o som
           do Noise&amp;Gain diretamente no teu navegador antes do lançamento do hardware.
         </p>
       </div>
       <div class="demo__action">
-        <button type="button" class="btn btn--primary" data-abrir-waitlist>Avisem-me quando a demo abrir</button>
-        <p>Os inscritos na lista de espera recebem o acesso primeiro.</p>
+        <button type="button" class="btn btn--primary" data-abrir-waitlist data-i18n="demo.cta">Avisem-me quando a demo abrir</button>
+        <p data-i18n="demo.note">Os inscritos na lista de espera recebem o acesso primeiro.</p>
       </div>
     </section>
 
+
     <!-- ===== Como funciona ===== -->
     <section id="como" class="section container">
-      <h2>Como funciona</h2>
+      <h2 data-i18n="how.h2">Como funciona</h2>
 
       <div class="steps">
         <div class="step">
           <p class="step__number">1</p>
-          <h3>Cria ou escolhe</h3>
-          <p>Desenvolve um efeito ou descobre um na biblioteca da comunidade.</p>
+          <h3 data-i18n="how.1.title">Cria ou escolhe</h3>
+          <p data-i18n="how.1.text">Desenvolve um efeito ou descobre um na biblioteca da comunidade.</p>
         </div>
         <div class="step">
           <p class="step__number">2</p>
-          <h3>Testa no computador</h3>
-          <p>Ouve o resultado em casa antes de o levares para a estrada.</p>
+          <h3 data-i18n="how.2.title">Testa no computador</h3>
+          <p data-i18n="how.2.text">Ouve o resultado em casa antes de o levares para a estrada.</p>
         </div>
         <div class="step">
           <p class="step__number">3</p>
-          <h3>Transfere para o pedal</h3>
-          <p>Liga o pedal, envia os efeitos e organiza-os em presets.</p>
+          <h3 data-i18n="how.3.title">Transfere para o pedal</h3>
+          <p data-i18n="how.3.text">Liga o pedal, envia os efeitos e organiza-os em presets.</p>
         </div>
         <div class="step">
           <p class="step__number">4</p>
-          <h3>Toca onde quiseres</h3>
-          <p>Liga, pisa e toca. Palco, estúdio ou uma cave sem internet.</p>
+          <h3 data-i18n="how.4.title">Toca onde quiseres</h3>
+          <p data-i18n="how.4.text">Liga, pisa e toca. Palco, estúdio ou uma cave sem internet.</p>
         </div>
       </div>
     </section>
@@ -141,8 +140,8 @@
     <section id="pedal" class="section section--alt">
       <div class="container split">
         <div class="split__text">
-          <h2>Só efeitos. Sem complicações.</h2>
-          <p>
+          <h2 data-i18n="pedal.h2">Só efeitos. Sem complicações.</h2>
+          <p data-i18n="pedal.text">
             Um pedal pensado para quem quer tocar, não configurar. Menos peso no carro,
             menos pedais para comprar e presets para mudar de som em segundos.
           </p>
@@ -151,35 +150,34 @@
         <ul class="facts">
           <li>
             <span class="facts__value">~60</span>
-            <span class="facts__desc">efeitos guardados no próprio dispositivo</span>
+            <span class="facts__desc" data-i18n="pedal.f1">efeitos guardados no próprio dispositivo</span>
           </li>
           <li>
             <span class="facts__value">Presets</span>
-            <span class="facts__desc">para trocar de efeito rapidamente em palco</span>
+            <span class="facts__desc" data-i18n="pedal.f2">para trocar de efeito rapidamente em palco</span>
           </li>
           <li>
             <span class="facts__value">Offline</span>
-            <span class="facts__desc">funciona sem computador e sem ligação à internet</span>
+            <span class="facts__desc" data-i18n="pedal.f3">funciona sem computador e sem ligação à internet</span>
           </li>
           <li>
-            <span class="facts__value">Simples</span>
-            <span class="facts__desc">só efeitos, sem amplificadores nem menus complicados</span>
+            <span class="facts__value" data-i18n="pedal.f4v">Simples</span>
+            <span class="facts__desc" data-i18n="pedal.f4">só efeitos, sem amplificadores nem menus complicados</span>
           </li>
         </ul>
       </div>
-
     </section>
 
 
     <!-- ===== Acesso antecipado ===== -->
     <section id="acesso" class="section container early">
-      <p class="eyebrow">Acesso antecipado</p>
-      <p class="early__value">Desconto para os primeiros inscritos</p>
-      <p class="early__note">
+      <p class="eyebrow" data-i18n="early.eyebrow">Acesso antecipado</p>
+      <p class="early__value" data-i18n="early.value">Desconto para os primeiros inscritos</p>
+      <p class="early__note" data-i18n="early.note">
         Quem entrar agora na lista de espera tem desconto de early adopter no lançamento,
         além de acesso prioritário à demo e aos primeiros testes beta.
       </p>
-      <a class="btn btn--primary" href="#contacto">Garantir acesso antecipado</a>
+      <a class="btn btn--primary" href="#contacto" data-i18n="early.cta">Garantir acesso antecipado</a>
     </section>
 
 
@@ -187,17 +185,17 @@
     <section id="criadores" class="section container">
       <div class="creators">
         <div class="creators__text">
-          <h2>Cria. Partilha. Vende.</h2>
-          <p>
+          <h2 data-i18n="cre.h2">Cria. Partilha. Vende.</h2>
+          <p data-i18n="cre.text">
             Programadores, entusiastas de DIY e músicos curiosos podem desenvolver os seus
             próprios efeitos, publicá-los no marketplace e ganhar com o que criam.
           </p>
         </div>
 
         <div class="creators__card">
-          <p class="eyebrow">Para criadores</p>
-          <p>Ferramentas abertas, documentação e uma comunidade para testar as tuas ideias.</p>
-          <a class="btn btn--outline" href="#contacto">Quero ser criador</a>
+          <p class="eyebrow" data-i18n="cre.eyebrow">Para criadores</p>
+          <p data-i18n="cre.card">Ferramentas abertas, documentação e uma comunidade para testar as tuas ideias.</p>
+          <a class="btn btn--outline" href="#contacto" data-i18n="cre.cta">Quero ser criador</a>
         </div>
       </div>
     </section>
@@ -206,16 +204,17 @@
     <!-- ===== Lista de espera ===== -->
     <section id="contacto" class="section waitlist">
       <div class="container">
-        <h2>Entra na lista de espera</h2>
-        <p class="waitlist__text">
+        <h2 data-i18n="wl.h2">Entra na lista de espera</h2>
+        <p class="waitlist__text" data-i18n="wl.text">
           Estamos em fase de validação. Deixa o teu email, diz-nos se és músico, criador de
           efeitos ou os dois, e avisamos-te quando houver novidades, como a demo no browser
           ou os primeiros beta testes. Os primeiros inscritos garantem desconto de early adopter.
         </p>
-        <button type="button" class="btn btn--dark" data-abrir-waitlist>Garantir acesso antecipado</button>
+        <button type="button" class="btn btn--dark" data-abrir-waitlist data-i18n="wl.cta">Garantir acesso antecipado</button>
         <p class="waitlist__privacy">
-          Usamos o teu email apenas para te contactar sobre o projeto Noise&amp;Gain.
-          Podes pedir a remoção a qualquer momento: [EMAIL DA EQUIPA]
+          <span data-i18n="wl.privacy">Usamos o teu email apenas para te contactar sobre o projeto Noise&amp;Gain.
+          Podes pedir a remoção a qualquer momento:</span>
+          <a href="mailto:noiseandgain2026@gmail.com">noiseandgain2026@gmail.com</a>
         </p>
       </div>
     </section>
@@ -224,18 +223,18 @@
     <!-- ===== Inquérito ===== -->
     <section id="inquerito" class="survey container">
       <div class="survey__text">
-        <h2>Ajuda-nos a melhorar</h2>
-        <p>Responde a um inquérito curto. As tuas respostas vão moldar o produto e o preço final.</p>
+        <h2 data-i18n="sv.h2">Ajuda-nos a melhorar</h2>
+        <p data-i18n="sv.text">Responde a um inquérito curto. As tuas respostas vão moldar o produto e o preço final.</p>
         <ul class="survey__list">
-          <li>Como usas hoje os pedais em palco e quanto equipamento transportas</li>
-          <li>Que preço te parece razoável para um pedal que substitui dezenas de pedais</li>
-          <li>Se te interessava criar e vender os teus próprios efeitos</li>
+          <li data-i18n="sv.l1">Como usas hoje os pedais em palco e quanto equipamento transportas</li>
+          <li data-i18n="sv.l2">Que preço te parece razoável para um pedal que substitui dezenas de pedais</li>
+          <li data-i18n="sv.l3">Se te interessava criar e vender os teus próprios efeitos</li>
         </ul>
       </div>
       <a class="btn btn--outline"
          href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASNARH1UNUpFOEdQVkRCNDRXS0ZFQkxaUjZHWFBPVy4u"
          target="_blank"
-         rel="noopener noreferrer">Responder ao inquérito</a>
+         rel="noopener noreferrer" data-i18n="sv.cta">Responder ao inquérito</a>
     </section>
 
   </main>
@@ -243,7 +242,7 @@
 
   <!-- ===== Rodapé ===== -->
   <footer class="site-footer container">
-    <span>Noise&amp;Gain · IET 2026 · Universidade de Coimbra</span>
+    <span data-i18n="foot.left">Noise&amp;Gain · IET 2026 · Universidade de Coimbra</span>
     <span>Diogo Teixeira · Duarte Simões · Rodrigo Conceição · Sofia Relvão · João Cruz</span>
   </footer>
 
@@ -251,24 +250,24 @@
   <!-- ===== Popup Lista de Espera ===== -->
   <dialog id="modal-waitlist" class="modal">
     <div class="modal__box">
-      <button type="button" class="modal__close" id="fechar-waitlist" aria-label="Fechar">&times;</button>
-      <p class="eyebrow">Lista de espera</p>
-      <h3>Entra na lista de espera</h3>
-      <p class="modal__desc">Deixa o teu email para receberes novidades, desconto de early adopter e acesso aos primeiros testes.</p>
+      <button type="button" class="modal__close" id="fechar-waitlist" aria-label="Fechar" data-i18n-attr="aria-label:modal.close">&times;</button>
+      <p class="eyebrow" data-i18n="modal.eyebrow">Lista de espera</p>
+      <h3 data-i18n="modal.h3">Entra na lista de espera</h3>
+      <p class="modal__desc" data-i18n="modal.desc">Deixa o teu email para receberes novidades, desconto de early adopter e acesso aos primeiros testes.</p>
 
       <form id="form-waitlist" class="modal__form">
         <label>
-          <span>Email</span>
-          <input type="email" name="email" placeholder="O teu email principal" required>
+          <span data-i18n="modal.email">Email</span>
+          <input type="email" name="email" placeholder="O teu email principal" data-i18n-attr="placeholder:modal.email.ph" required>
         </label>
 
         <label>
-          <span>Qual é o teu perfil?</span>
+          <span data-i18n="modal.profile">Qual é o teu perfil?</span>
           <select name="perfil" required>
-            <option value="" disabled selected>Escolhe uma opção</option>
-            <option value="Músico">Músico de concerto ou estúdio</option>
-            <option value="Criador de efeitos">Criador de efeitos ou programador</option>
-            <option value="Músico e Criador">Músico e criador (DIY)</option>
+            <option value="" disabled selected data-i18n="modal.opt0">Escolhe uma opção</option>
+            <option value="Músico" data-i18n="modal.opt1">Músico de concerto ou estúdio</option>
+            <option value="Criador de efeitos" data-i18n="modal.opt2">Criador de efeitos ou programador</option>
+            <option value="Músico e Criador" data-i18n="modal.opt3">Músico e criador (DIY)</option>
           </select>
         </label>
 
@@ -279,13 +278,125 @@
   </dialog>
 
   <script>
+    /* ===== Tradução PT / EN =====
+       O português é o texto que está no HTML (funciona mesmo sem JavaScript).
+       Aqui só está o inglês; ao mudar de idioma, o texto original é guardado e restaurado. */
+    const EN = {
+      "lang.group": "Language",
+      "nav.platform": "Platform", "nav.pedal": "Pedal", "nav.creators": "Creators", "nav.waitlist": "Waitlist",
+      "hero.eyebrow": "Plug-and-play effects pedal",
+      "hero.h1": "Set it up once. Plug in and play.",
+      "hero.lead": "One pedal, endless effects: create, share and play offline. Pick your effects on the computer, send them to the pedal and forget the rest. Effects only, no amps and no complicated menus.",
+      "hero.cta1": "I want to be among the first", "hero.cta2": "How it works",
+      "hero.art": "Illustration of the Noise&amp;Gain pedal",
+      "plat.h2": "Three pieces, one ecosystem",
+      "plat.intro": "From the computer to the stage, everything connected and open to the community.",
+      "plat.c1.label": "01 · PLATFORM",
+      "plat.c1.text": "Create and try out effects pedals right on your computer, as plugins. Publish your own or use other musicians' effects.",
+      "plat.c2.label": "02 · HARDWARE",
+      "plat.c2.text": "A compact pedal that stores your effects and plays them on its own. Connect it to the computer only to transfer.",
+      "plat.c3.label": "03 · COMMUNITY", "plat.c3.title": "Open marketplace",
+      "plat.c3.text": "Buy, sell and share effects. Software and hardware follow proven open-source principles.",
+      "demo.eyebrow": "Browser demo",
+      "demo.h2": "Hear the sound before the pedal exists",
+      "demo.text": "We are building an interactive Web Audio demo, so you can try the Noise&amp;Gain sound right in your browser before the hardware launches.",
+      "demo.cta": "Let me know when the demo opens",
+      "demo.note": "People on the waitlist get access first.",
+      "how.h2": "How it works",
+      "how.1.title": "Create or choose", "how.1.text": "Build an effect or discover one in the community library.",
+      "how.2.title": "Test on the computer", "how.2.text": "Hear the result at home before taking it on the road.",
+      "how.3.title": "Transfer to the pedal", "how.3.text": "Connect the pedal, send the effects and organise them into presets.",
+      "how.4.title": "Play anywhere", "how.4.text": "Plug in, step on it and play. Stage, studio or a basement with no internet.",
+      "pedal.h2": "Effects only. No hassle.",
+      "pedal.text": "A pedal made for people who want to play, not configure. Less weight in the car, fewer pedals to buy and presets to change your sound in seconds.",
+      "pedal.f1": "effects stored on the device itself",
+      "pedal.f2": "to switch effects quickly on stage",
+      "pedal.f3": "works without a computer and without an internet connection",
+      "pedal.f4v": "Simple", "pedal.f4": "effects only, no amps and no complicated menus",
+      "early.eyebrow": "Early access",
+      "early.value": "A discount for the first sign-ups",
+      "early.note": "Anyone who joins the waitlist now gets an early-adopter discount at launch, plus priority access to the demo and the first beta tests.",
+      "early.cta": "Get early access",
+      "cre.h2": "Create. Share. Sell.",
+      "cre.text": "Developers, DIY enthusiasts and curious musicians can build their own effects, publish them on the marketplace and earn from what they create.",
+      "cre.eyebrow": "For creators",
+      "cre.card": "Open tools, documentation and a community to test your ideas.",
+      "cre.cta": "I want to be a creator",
+      "wl.h2": "Join the waitlist",
+      "wl.text": "We are in the validation phase. Leave your email, tell us whether you are a musician, an effects creator or both, and we will let you know when there is news, such as the browser demo or the first beta tests. The first sign-ups get an early-adopter discount.",
+      "wl.cta": "Get early access",
+      "wl.privacy": "We only use your email to contact you about the Noise&amp;Gain project. You can ask to be removed at any time:",
+      "sv.h2": "Help us improve",
+      "sv.text": "Take a short survey. Your answers will shape the product and the final price.",
+      "sv.l1": "How you use pedals on stage today and how much gear you carry",
+      "sv.l2": "What price seems reasonable for one pedal that replaces dozens of pedals",
+      "sv.l3": "Whether you would like to create and sell your own effects",
+      "sv.cta": "Take the survey",
+      "foot.left": "Noise&amp;Gain · IET 2026 · University of Coimbra",
+      "modal.close": "Close",
+      "modal.eyebrow": "Waitlist", "modal.h3": "Join the waitlist",
+      "modal.desc": "Leave your email to get news, an early-adopter discount and access to the first tests.",
+      "modal.email": "Email", "modal.email.ph": "Your main email",
+      "modal.profile": "What is your profile?",
+      "modal.opt0": "Choose an option",
+      "modal.opt1": "Gigging or studio musician",
+      "modal.opt2": "Effects creator or developer",
+      "modal.opt3": "Musician and creator (DIY)",
+      "form.submit": "Get early access",
+      "form.saving": "Saving...",
+      "form.ok": "You're signed up! Thanks for your interest.",
+      "form.err": "Error sending. Please try again.",
+      "meta.title": "Noise&amp;Gain · One pedal, endless effects",
+      "meta.desc": "One pedal, endless effects: create, share and play offline. Join the Noise&Gain waitlist and get early access."
+    };
+    const PT_MSG = {
+      "form.submit": "Garantir acesso antecipado",
+      "form.saving": "A guardar...",
+      "form.ok": "Inscrição registada! Obrigado pelo interesse.",
+      "form.err": "Erro ao enviar. Tenta novamente."
+    };
+    const PT_META = { title: document.title, desc: document.querySelector('meta[name="description"]').content };
+
+    let lang = "pt";
+    const msg = key => (lang === "en" ? EN[key] : PT_MSG[key]);
+
+    function setLang(next) {
+      lang = next;
+      document.documentElement.lang = next;
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        if (el.dataset.pt === undefined) el.dataset.pt = el.innerHTML;
+        el.innerHTML = next === "en" ? EN[el.dataset.i18n] : el.dataset.pt;
+      });
+
+      document.querySelectorAll("[data-i18n-attr]").forEach(el => {
+        el.dataset.i18nAttr.split(";").forEach(pair => {
+          const [attr, key] = pair.split(":");
+          const ptKey = "pt-" + attr;
+          if (el.dataset[ptKey] === undefined) el.dataset[ptKey] = el.getAttribute(attr);
+          const val = next === "en" ? EN[key].replace(/&amp;/g, "&") : el.dataset[ptKey];
+          el.setAttribute(attr, val);
+        });
+      });
+
+      submitBtn.textContent = msg("form.submit");
+      const tmp = document.createElement("textarea");
+      tmp.innerHTML = EN["meta.title"];
+      document.title = next === "en" ? tmp.value : PT_META.title;
+      document.querySelector('meta[name="description"]').content = next === "en" ? EN["meta.desc"] : PT_META.desc;
+
+      document.querySelectorAll(".lang__btn").forEach(b =>
+        b.setAttribute("aria-pressed", String(b.dataset.lang === next)));
+      try { localStorage.setItem("lang", next); } catch (e) {}
+    }
+
+    /* ===== Popup e formulário ===== */
     const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyR7Hljdw-UKBiIBY6UOhvjwzJhQ6cL7unrVrWH0PJYR77P4MEEpTcDFiZUk_AdUYo/exec";
     const modal = document.getElementById("modal-waitlist");
     const form = document.getElementById("form-waitlist");
     const feedback = document.getElementById("waitlist-feedback");
     const submitBtn = document.getElementById("btn-submit-waitlist");
 
-    // Abrir popup ao clicar nos botões com data-abrir-waitlist
     document.querySelectorAll("[data-abrir-waitlist]").forEach(btn => {
       btn.addEventListener("click", (e) => {
         e.preventDefault();
@@ -293,22 +404,20 @@
       });
     });
 
-    // Fechar popup no X ou ao clicar fora da caixa
     document.getElementById("fechar-waitlist").addEventListener("click", () => modal.close());
     modal.addEventListener("click", (e) => {
       if (e.target === modal) modal.close();
     });
 
-    // Enviar dados para o Google Sheets
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       submitBtn.disabled = true;
-      submitBtn.textContent = "A guardar...";
+      submitBtn.textContent = msg("form.saving");
       feedback.textContent = "";
 
       const payload = {
         email: form.email.value.trim(),
-        perfil: form.perfil.value
+        perfil: form.perfil.value   // os valores ficam sempre em português na folha
       };
 
       try {
@@ -318,16 +427,25 @@
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload)
         });
-        feedback.textContent = "Inscrição registada! Obrigado pelo interesse.";
+        feedback.textContent = msg("form.ok");
         form.reset();
         setTimeout(() => modal.close(), 1800);
       } catch (err) {
-        feedback.textContent = "Erro ao enviar. Tenta novamente.";
+        feedback.textContent = msg("form.err");
       } finally {
         submitBtn.disabled = false;
-        submitBtn.textContent = "Garantir acesso antecipado";
+        submitBtn.textContent = msg("form.submit");
       }
     });
+
+    /* ===== Seletor de idioma ===== */
+    document.querySelectorAll(".lang__btn").forEach(b =>
+      b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+    let saved = null;
+    try { saved = localStorage.getItem("lang"); } catch (e) {}
+    const initial = saved || ((navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en");
+    if (initial === "en") setLang("en");
   </script>
 
 
