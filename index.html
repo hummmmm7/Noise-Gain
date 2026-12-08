@@ -378,9 +378,9 @@
       document.querySelectorAll("[data-i18n-attr]").forEach(el => {
         el.dataset.i18nAttr.split(";").forEach(pair => {
           const [attr, key] = pair.split(":");
-          const ptKey = "pt-" + attr;
-          if (el.dataset[ptKey] === undefined) el.dataset[ptKey] = el.getAttribute(attr);
-          const val = next === "en" ? EN[key].replace(/&amp;/g, "&") : el.dataset[ptKey];
+          const ptKey = "data-pt-" + attr;
+          if (!el.hasAttribute(ptKey)) el.setAttribute(ptKey, el.getAttribute(attr));
+          const val = next === "en" ? EN[key].replace(/&amp;/g, "&") : el.getAttribute(ptKey);
           el.setAttribute(attr, val);
         });
       });
