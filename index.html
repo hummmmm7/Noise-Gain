@@ -235,8 +235,10 @@
           <li data-i18n="sv.l3">Se te interessava criar e vender os teus próprios efeitos</li>
         </ul>
       </div>
-      <a class="btn btn--outline"
-         href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASNARH1UNUpFOEdQVkRCNDRXS0ZFQkxaUjZHWFBPVy4u"
+      <a class="btn btn--outline" id="link-inquerito"
+         href="https://forms.gle/BFCYnmsGb3gQpnCr7"
+         data-href-pt="https://forms.gle/BFCYnmsGb3gQpnCr7"
+         data-href-en="https://forms.gle/28Zh6CRjjimjtd958"
          target="_blank"
          rel="noopener noreferrer" data-i18n="sv.cta">Responder ao inquérito</a>
     </section>
@@ -384,6 +386,11 @@
       });
 
       submitBtn.textContent = msg("form.submit");
+
+      // inquérito na língua escolhida
+      const survey = document.getElementById("link-inquerito");
+      survey.href = next === "en" ? survey.dataset.hrefEn : survey.dataset.hrefPt;
+
       const tmp = document.createElement("textarea");
       tmp.innerHTML = EN["meta.title"];
       document.title = next === "en" ? tmp.value : PT_META.title;
